@@ -1,54 +1,79 @@
-<!DOCTYPE html>
-<html>
-<head><meta charset="UTF-8">
-    <title>Emanuel's Donations</title>
 
-    <style>
-        body {
-            background: #111;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding-top: 100px;
-        }
+<h1 class="page-title">Emanuel’s links</h1>
 
-        h1 {
-            font-size: 45px;
-        }
+<div class="menu">
+  <a class="tile" href="YOUR_DONATION_URL">
+    <span>💜</span>
+    <div><h2>Donations</h2><p>Support my work</p></div>
+    <span class="arrow">↗</span>
+  </a>
 
-        p {
-            font-size: 18px;
-            color: #bbb;
-        }
+  <a class="tile" href="YOUR_TIKTOK_URL">
+    <span>🎵</span>
+    <div><h2>TikTok</h2><p>Follow me</p></div>
+    <span class="arrow">↗</span>
+  </a>
 
-        .donate {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 15px 30px;
-            background: #0075ff;
-            color: white;
-            text-decoration: none;
-            border-radius: 12px;
-            font-size: 18px;
-        }
+  <a class="tile" href="YOUR_INSTAGRAM_URL">
+    <span>📸</span>
+    <div><h2>Instagram</h2><p>Find me on Instagram</p></div>
+    <span class="arrow">↗</span>
+  </a>
 
-        .donate:hover {
-            opacity: 0.8;
-        }
-    </style>
-</head>
+  <a class="tile" href="YOUR_TELEGRAM_URL">
+    <span>✈️</span>
+    <div><h2>Telegram</h2><p>Join me on Telegram</p></div>
+    <span class="arrow">↗</span>
+  </a>
+</div>
 
-<body>
+<style>
+body {
+  background: #0b0b0b;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 24px;
+}
 
-    <h1>Support Me 💖</h1>
+.page-title {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 22px;
+}
 
-    <p>If you'd like to support me, you can donate through Revolut!</p>
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
 
-    <a class="donate"
-       href="https://https://revolut.me/emanue_qg_cco0"
-       target="_blank">
-        💸 Donate with Revolut
-    </a>
+.tile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  min-height: 90px;
+  border-radius: 20px;
+  background: #191919;
+  color: white;
+  text-decoration: none;
+}
 
-</body>
-</html>
+.tile span:first-child {
+  font-size: 26px;
+}
+
+.tile h2 {
+  margin: 0 0 5px;
+}
+
+.tile p {
+  margin: 0;
+  color: #aaa;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 22px;
+}
+</style>
